@@ -1,62 +1,65 @@
-# 🎲 Ludo
+# 🎲 Ludo Game
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![GitHub stars](https://img.shields.io/github/stars/mort3za/ludo.svg)](https://github.com/mort3za/ludo/stargazers)
+A simple **Ludo Game** built using **JavaScript** and basic web development concepts. This project was created as a beginner-level project to practice JavaScript functions, game logic, DOM manipulation, and event handling.
 
-An in-browser **Ludo (Mensch ärgere Dich nicht / Mench)** board game — playable entirely offline as a Progressive Web App. Roll the dice, race your pieces home, and knock your opponents back to start.
+## 🚀 Features
 
-**[Play Now](https://mort3za.github.io/ludo)**
+* 🎲 Roll the dice
+* 🟢 Basic Ludo game mechanics
+* 👥 Player movement
+* 🔄 Turn-based gameplay
+* 🎯 Basic winning/game logic
+* 🖥️ Simple and interactive user interface
 
-![Ludo Game](https://mort3za.github.io/ludo/img/poster.png)
+## 🛠️ Technologies Used
 
----
+* **HTML5** – Structure
+* **CSS3** – Styling and layout
+* **JavaScript** – Game logic and interactions
+* **Basic JavaScript Framework/Library** – Used for building the game interface
 
-## Features
+## 📚 What I Learned
 
-- **Offline-ready** — installable as a PWA; works with no internet connection after the first load.
-- **Local multiplayer** — 2–4 players on the same device, taking turns.
-- **Persistent state** — game progress is saved to local storage via Vuex so you can resume where you left off.
-- **Fair dice** — randomness powered by the Mersenne Twister PRNG.
-- **Responsive design** — plays well on phones, tablets, and desktops.
+While building this project, I practiced:
 
-## Tech Stack
+* JavaScript functions
+* Variables and data types
+* Conditional statements
+* Loops
+* Event handling
+* DOM manipulation
+* Basic game logic
+* Managing player turns
+* Connecting JavaScript with the web interface
 
-| Layer | Technology |
-|-------|-----------|
-| Framework | Vue 2 + Vue Router + Vuex |
-| Language | TypeScript (class-style components via `vue-class-component`) |
-| Styling | SCSS + Bootstrap 4 + `sass-rem` |
-| Tooling | Vue CLI 4, Babel, ESLint, Prettier |
-| Testing | Jest (unit) · Cypress (e2e) |
-| CI/CD | GitHub Actions → GitHub Pages |
+## 🎮 How to Play
 
-## Getting Started
+1. Open the game in your browser.
+2. Click the **Roll Dice** button.
+3. Move your token according to the dice result.
+4. Take turns with the other players.
+5. Reach the finishing point to win the game.
 
-### Prerequisites
+## 📂 Project Structure
 
-- **Node.js** ≥ 10
-- **Yarn** (recommended) or npm
-
-### Install & Run
-
-```bash
-# Clone the repo
-git clone https://github.com/mort3za/ludo.git
-cd ludo
-
-# Install dependencies
-yarn install
-
-# Start the dev server (hot-reload)
-yarn serve
+```text
+Ludo-Game/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
 ```
 
-The app will be available at `http://localhost:8080` (or the next free port).
+## 🔮 Future Improvements
 
-## License
+* Add multiplayer functionality
+* Add animations
+* Improve game rules and movement logic
+* Add sound effects
+* Add a scoreboard
+* Make the game fully responsive
 
-This project is licensed under the **GNU General Public License v3.0** — see the [LICENSE](LICENSE) file for details.
+## 👨‍💻 About the Project
 
-## Acknowledgments
-
-Built with Vue.js, TypeScript, and a love for classic board games.
+This project was developed as part of my **JavaScript learning journey** to understand how basic programming concepts can be used to create an interactive browser-based game.
